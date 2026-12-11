@@ -153,7 +153,7 @@ catalog:
   magic-string: "^0.30.21"
   mime: "^4.0.7"
   miniflare: "^4.20260701.0"
-  mongodb: "^6.10.0"
+  mongodb: "^7.9.0"
   mysql2: "^3.24.2"
   next: "16.2.10"
   nitro: "^3.0.260415-beta"
